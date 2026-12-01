@@ -1,0 +1,6 @@
+{
+  "name": "YTTA #2",
+  "description": "A modern Web Proxy and Virtual Browser with multi-engine CORS bridging, automatic proxy fallback, smart omnibox search, and device profile emulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
